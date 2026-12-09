@@ -1,10 +1,15 @@
 import { SkillGroup } from "@/types";
-import { Database, MonitorSmartphone, Server, SquareTerminal } from "lucide-react";
+import {
+  Database,
+  MonitorSmartphone,
+  Server,
+  SquareTerminal,
+} from "lucide-react";
 
 export const skills: SkillGroup[] = [
   {
     icon: MonitorSmartphone,
-    accent: 'primary',
+    accent: "primary",
     tag: "CLIENT",
     skill: "Frontend",
     description: "Responsive, accessible interfaces with React and Next.js.",
@@ -19,7 +24,7 @@ export const skills: SkillGroup[] = [
   },
   {
     icon: Server,
-    accent: 'secondary',
+    accent: "secondary",
     tag: "SERVER",
     skill: "Backend",
     description: "REST APIs with authentication and request validation.",
@@ -27,21 +32,15 @@ export const skills: SkillGroup[] = [
   },
   {
     icon: Database,
-    accent: 'tertiary',
+    accent: "tertiary",
     tag: "STORAGE",
     skill: "Database & Backend Services",
     description: "Relational schemas and queries with PostgreSQL and Prisma.",
-    stacks: [
-        "PostgreSQL",
-        "Prisma ORM",
-        "Appwrite BaaS",
-        "MongoDB",
-        "Mongoose",
-    ],
+    stacks: ["PostgreSQL", "Prisma ORM", "Appwrite BaaS"],
   },
   {
     icon: SquareTerminal,
-    accent: 'primary-fixed',
+    accent: "primary-fixed",
     tag: "TOOLING",
     skill: "Tooling & Deployment",
     description:
